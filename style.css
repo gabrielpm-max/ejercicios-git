@@ -1,0 +1,59 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/* Configuración general */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+/* Contenedor principal para alinear las tarjetas de forma horizontal */
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 150px; /* Espaciado de separación entre las tarjetas */
+    flex-wrap: wrap; /* Permite que se adapten si la pantalla es pequeña */
+}
+
+/* Estructura individual de cada tarjeta */
+.tarjeta {
+    width: 200px;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: #fff;
+}
+
+/* Cabecera de la tarjeta (Fondo negro, texto blanco) */
+.cabecera {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Cuerpo de la tarjeta (Fondo blanco, texto centrado) */
+.cuerpo {
+    padding: 15px;
+    flex-grow: 1; /* Hace que el cuerpo ocupe todo el espacio disponible */
+    font-size: 13px;
+    color: #333;
+}
+
+.cuerpo p {
+    margin: 8px 0;
+}
+
+/* Pie de la tarjeta (Fondo gris, texto blanco) */
+.pie {
+    background-color: #a0a0a0;
+    color: #ffffff;
+    padding: 8px;
+    font-size: 13px;
+}
